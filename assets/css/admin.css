@@ -1,0 +1,461 @@
+/* ============================================================
+   tecnikgeek-category — Admin CSS — Stile TecnikGeek
+   Author: TecnikGeek | https://pietrodefilippis.it
+   Version: 1.0.2
+   ============================================================ */
+
+/* ---------- Variabili TK ---------- */
+:root {
+  --tk-blue:       #2271b1;
+  --tk-blue-dark:  #135e96;
+  --tk-blue-light: #e8f0fb;
+  --tk-red:        #c0392b;
+  --tk-red-light:  #fdf2f0;
+  --tk-border:     #c3c4c7;
+  --tk-bg:         #f6f7f7;
+  --tk-bg-card:    #ffffff;
+  --tk-text:       #1d2327;
+  --tk-muted:      #646970;
+  --tk-radius:     8px;
+  --tk-radius-sm:  5px;
+  --tk-shadow:     0 1px 4px rgba(0,0,0,.08);
+  --tk-shadow-md:  0 2px 10px rgba(0,0,0,.11);
+}
+
+/* ---------- Wrapper pagina ---------- */
+.tecnikgeek-category-wrap {
+  max-width: 100%;
+  padding-top: 12px;
+}
+
+/* ---------- Help / shortcode ---------- */
+.tecnikgeek-category-help {
+  background: var(--tk-blue-light);
+  border-left: 4px solid var(--tk-blue);
+  border-radius: var(--tk-radius-sm);
+  padding: 10px 14px;
+  margin: 0 0 20px 0;
+  color: var(--tk-text);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.tecnikgeek-category-help code {
+  background: #dce8f6;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 12.5px;
+  color: var(--tk-blue-dark);
+}
+
+/* ---------- Card sezione ---------- */
+.tecnikgeek-category-card {
+  background: var(--tk-bg-card);
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius);
+  box-shadow: var(--tk-shadow);
+  padding: 20px 24px;
+  margin: 0 0 20px 0;
+}
+.tecnikgeek-category-card h2 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--tk-blue-dark);
+  margin: 0 0 16px 0;
+  padding: 0 0 10px 0;
+  border-bottom: 1px solid #e2e5e8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tecnikgeek-category-card h2::before {
+  content: "";
+  display: inline-block;
+  width: 4px;
+  height: 16px;
+  background: var(--tk-blue);
+  border-radius: 2px;
+}
+
+/* ---------- Griglia impostazioni ---------- */
+.tecnikgeek-category-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+}
+.tecnikgeek-category-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--tk-muted);
+  text-transform: uppercase;
+  letter-spacing: .4px;
+}
+.tecnikgeek-category-fields input[type="number"] {
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  padding: 7px 10px;
+  font-size: 14px;
+  color: var(--tk-text);
+  background: #fafbfc;
+  transition: border-color .15s;
+}
+.tecnikgeek-category-fields input[type="number"]:focus {
+  border-color: var(--tk-blue);
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(34,113,177,.15);
+}
+
+/* ---------- Item blocco categoria ---------- */
+.tecnikgeek-category-items { margin-top: 4px; }
+
+.tecnikgeek-category-item {
+  background: var(--tk-bg-card);
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius);
+  margin: 0 0 12px 0;
+  box-shadow: var(--tk-shadow);
+  overflow: hidden;
+  transition: box-shadow .15s;
+}
+.tecnikgeek-category-item:hover {
+  box-shadow: var(--tk-shadow-md);
+}
+
+/* Testa item */
+.tecnikgeek-category-item-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: linear-gradient(90deg, #f0f6fc 0%, #f8f9fa 100%);
+  border-bottom: 1px solid #dde3e9;
+}
+.tecnikgeek-category-handle {
+  cursor: grab;
+  font-size: 18px;
+  color: var(--tk-muted);
+  user-select: none;
+  line-height: 1;
+}
+.tecnikgeek-category-handle:active { cursor: grabbing; }
+.tecnikgeek-category-item-title {
+  flex: 1;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--tk-blue-dark);
+}
+
+/* Bottone Rimuovi */
+.tecnikgeek-category-remove {
+  color: var(--tk-red) !important;
+  border: 1px solid var(--tk-red) !important;
+  background: var(--tk-red-light) !important;
+  border-radius: var(--tk-radius-sm) !important;
+  padding: 3px 10px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background .15s !important;
+  text-decoration: none !important;
+}
+.tecnikgeek-category-remove:hover {
+  background: #f9d6d2 !important;
+}
+
+/* Corpo item */
+.tecnikgeek-category-item-body {
+  padding: 16px 16px 12px;
+  background: #fcfcfd;
+}
+.tecnikgeek-category-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.tecnikgeek-category-col {
+  min-width: 200px;
+  flex-shrink: 0;
+}
+.tecnikgeek-category-grow { flex: 1; }
+
+/* Etichette */
+.tecnikgeek-category-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .4px;
+  color: var(--tk-muted);
+  margin-bottom: 6px;
+}
+
+/* Input generici dentro item */
+.tecnikgeek-category-item-body input[type="text"],
+.tecnikgeek-category-item-body input[type="url"],
+.tecnikgeek-category-item-body select {
+  width: 100%;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  padding: 7px 10px;
+  font-size: 13.5px;
+  color: var(--tk-text);
+  background: #fff;
+  box-sizing: border-box;
+  transition: border-color .15s;
+}
+.tecnikgeek-category-item-body input[type="text"]:focus,
+.tecnikgeek-category-item-body input[type="url"]:focus,
+.tecnikgeek-category-item-body select:focus {
+  border-color: var(--tk-blue);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(34,113,177,.15);
+}
+
+/* ---------- Term picker ---------- */
+.tecnikgeek-category-term-picker,
+.tecnikgeek-category-child-picker {
+  position: relative;
+}
+.tecnikgeek-category-term-search,
+.tecnikgeek-category-child-search {
+  width: 100%;
+}
+.tecnikgeek-category-term-results,
+.tecnikgeek-category-child-results {
+  position: absolute;
+  left: 0; right: 0; top: 100%;
+  background: #fff;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  box-shadow: var(--tk-shadow-md);
+  margin-top: 4px;
+  max-height: 180px;
+  overflow: auto;
+  display: none;
+  z-index: 99;
+}
+.tecnikgeek-category-term-results button,
+.tecnikgeek-category-child-results button {
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border: 0;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--tk-text);
+  border-bottom: 1px solid #f0f0f0;
+  transition: background .1s;
+}
+.tecnikgeek-category-term-results button:last-child,
+.tecnikgeek-category-child-results button:last-child { border-bottom: 0; }
+.tecnikgeek-category-term-results button:hover,
+.tecnikgeek-category-child-results button:hover {
+  background: var(--tk-blue-light);
+  color: var(--tk-blue-dark);
+}
+.tecnikgeek-category-term-selected {
+  margin-top: 5px;
+  font-size: 12px;
+  color: var(--tk-muted);
+  font-style: italic;
+}
+
+/* ---------- Upload immagine ---------- */
+.tecnikgeek-category-img-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.tecnikgeek-category-upload {
+  background: var(--tk-blue) !important;
+  color: #fff !important;
+  border-color: var(--tk-blue-dark) !important;
+  border-radius: var(--tk-radius-sm) !important;
+  font-size: 12px !important;
+  padding: 4px 12px !important;
+}
+.tecnikgeek-category-upload:hover { background: var(--tk-blue-dark) !important; }
+.tecnikgeek-category-clear {
+  border-radius: var(--tk-radius-sm) !important;
+  font-size: 12px !important;
+  padding: 4px 12px !important;
+}
+
+/* ---------- Checkbox inline ---------- */
+.tecnikgeek-category-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--tk-text);
+}
+.tecnikgeek-category-inline input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--tk-blue);
+}
+
+/* ---------- Sotto-categorie manuali ---------- */
+.tecnikgeek-category-children-head {
+  font-weight: 700;
+  font-size: 11.5px;
+  color: var(--tk-muted);
+  text-transform: uppercase;
+  letter-spacing: .3px;
+  margin: 10px 0 6px;
+}
+.tecnikgeek-category-child-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.tecnikgeek-category-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--tk-blue-light);
+  border: 1px solid #b8d0ef;
+  border-radius: 999px;
+  padding: 4px 10px 4px 12px;
+  font-size: 12.5px;
+  color: var(--tk-blue-dark);
+  font-weight: 600;
+}
+.tecnikgeek-category-tag-x {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+  color: var(--tk-blue);
+  padding: 0;
+  opacity: .7;
+  transition: opacity .15s;
+}
+.tecnikgeek-category-tag-x:hover { opacity: 1; color: var(--tk-red); }
+
+/* ---------- Bottone Aggiungi blocco ---------- */
+#tecnikgeek-category-add {
+  margin-top: 8px;
+  background: var(--tk-blue-light) !important;
+  color: var(--tk-blue-dark) !important;
+  border: 1px dashed var(--tk-blue) !important;
+  border-radius: var(--tk-radius-sm) !important;
+  font-weight: 700 !important;
+  padding: 6px 16px !important;
+  transition: background .15s !important;
+}
+#tecnikgeek-category-add:hover { background: #d4e8f8 !important; }
+
+/* ---------- Note a piè card ---------- */
+.tecnikgeek-category-note {
+  color: var(--tk-muted);
+  font-size: 12.5px;
+  margin-top: 14px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+/* ---------- Submit button ---------- */
+.tecnikgeek-category-wrap .submit .button-primary {
+  background: var(--tk-blue) !important;
+  border-color: var(--tk-blue-dark) !important;
+  border-radius: var(--tk-radius-sm) !important;
+  padding: 6px 20px !important;
+  font-weight: 700 !important;
+}
+.tecnikgeek-category-wrap .submit .button-primary:hover {
+  background: var(--tk-blue-dark) !important;
+}
+
+/* ---------- Voce vuota ---------- */
+.tecnikgeek-category-empty {
+  color: var(--tk-muted);
+  font-style: italic;
+  font-size: 12px;
+  list-style: none;
+}
+
+
+/* ── Telefono ──────────────────────────────────────────────────────────────
+   Le colonne della riga hanno `min-width: 200px` e non si restringono: bene
+   sullo schermo grande, ma sotto i 400px due colonne affiancate escono dallo
+   schermo. Qui vanno una sotto l'altra. Questo blocco serve anche dove il
+   foglio comune di tk-menu non arriva — per esempio sui minisiti di una rete,
+   dove tk-menu non è attivo e questo plugin sì. */
+@media (max-width: 782px) {
+    /* Il padding di 12px qui sopra vale per lo schermo grande: sul telefono
+       diventa una striscia vuota fra la barra di WordPress e la banda del
+       titolo. Va tolto in questo file, che è l'ultimo caricato. */
+    /* WordPress lascia 10px a sinistra del contenuto: sul telefono le lastre
+       vanno a filo. Questo foglio si carica solo sulla pagina del plugin,
+       quindi la regola non esce da qui. Sul sito principale ci pensa già il
+       foglio comune di tk-menu; serve dove tk-menu non gira, per esempio sui
+       minisiti di una rete. */
+    #wpcontent { padding-left: 0 !important; }
+    /* Il pulsante non va a filo del bordo: resta rientrato come il contenuto
+       delle card (18px), così non sembra appiccicato allo schermo. */
+    .tecnikgeek-category-wrap p.submit { padding-left: 18px; margin-top: 12px; }
+    .tecnikgeek-category-wrap { padding-top: 0; margin: 0; }
+    .tecnikgeek-category-wrap * { max-width: 100%; box-sizing: border-box; }
+    .tecnikgeek-category-row { flex-direction: column; gap: 10px; }
+    .tecnikgeek-category-col { min-width: 0; width: 100%; flex: 1 1 auto; }
+    .tecnikgeek-category-wrap select,
+    .tecnikgeek-category-wrap input[type="text"],
+    .tecnikgeek-category-wrap input[type="url"],
+    .tecnikgeek-category-wrap textarea { width: 100% !important; }
+    .tecnikgeek-category-children,
+    .tecnikgeek-category-item-body { overflow-wrap: anywhere; }
+}
+
+/* Il "Contattami" della sidebar va grande, a tutta la card — standard TK.
+   Serve anche dove il foglio comune di tk-menu non arriva (minisiti). */
+.tecnikgeek-category-wrap .tk-btn-contact {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* ── Classi al posto degli stili in riga (1.2.0) ── */
+.tecnikgeek-category-notice-anchor { margin: 0; padding: 0; height: 0; border: 0; }
+.tecnikgeek-category-center { text-align: center; }
+.tecnikgeek-category-text { color: var(--tk-gray-700); font-size: 14px; line-height: 1.7; }
+.tecnikgeek-category-steps { margin: 0 0 0 20px; color: var(--tk-gray-700); font-size: 14px; line-height: 1.9; }
+.tecnikgeek-category-features { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 13px; color: var(--tk-gray-700); }
+.tecnikgeek-category-features .dashicons { color: var(--tk-green); }
+.tecnikgeek-category-hidden { display: none !important; }
+.tecnikgeek-category-no-results { padding: 8px 10px; opacity: .6; }
+.tecnikgeek-category-handle .dashicons { font-size: 18px; width: 18px; height: 18px; }
+#tecnikgeek-category-add .dashicons { font-size: 16px; width: 16px; height: 16px; vertical-align: text-bottom; }
+.tecnikgeek-category-wrap .tk-card .tecnikgeek-category-help { margin: 0; }
+@media (max-width: 782px) {
+    .tecnikgeek-category-features { grid-template-columns: 1fr; }
+}
+
+/* Select: keep the arrow even when a background colour is set. */
+.tecnikgeek-category-item-body select {
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 30px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2364748b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;
+}
+#tecnikgeek-category-add .dashicons { line-height: 20px; vertical-align: middle; }
+
+/* Phones: WordPress draws a larger tick, the box must follow it. */
+@media (max-width: 782px) {
+  .tecnikgeek-category-inline input[type="checkbox"] { width: 1.5625rem; height: 1.5625rem; flex: none; }
+}

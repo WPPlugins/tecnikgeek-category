@@ -1,0 +1,421 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tecnikgeek-category 1.3.3\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: tecnikgeek-category\n"
+
+msgid "Grid"
+msgstr "网格"
+
+msgid "FAQ"
+msgstr "常见问题"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Category grid to place anywhere with a shortcode"
+msgstr "可用简码放置在任意位置的分类网格"
+
+msgid "How it works"
+msgstr "工作原理"
+
+msgid "What is this plugin for?"
+msgstr "这个插件有什么用？"
+
+msgid ""
+"It builds a <strong>grid of categories</strong>, each with an image, a title"
+" and some links under it, to place anywhere on the site. You set it up once "
+"here and show it with a shortcode: if you change an image tomorrow, it "
+"changes everywhere you used the grid."
+msgstr ""
+"它可以创建一个<strong>分类网格</strong>，每个分类都带有图片、标题和下方的若干链接，可放置在站点的任意位置。您只需在这里设置一次，然后用简码显示：以后更换图片时，所有使用该网格的地方都会同步更新。"
+
+msgid "How do I put it in a page?"
+msgstr "如何将它放到页面中？"
+
+msgid ""
+"With the <code>[tecnikgeek_category_grid]</code> shortcode, in a page, a "
+"post or a widget. In the block editor use the <em>Shortcode</em> block; page"
+" builders have a shortcode element too. You can add your own class for "
+"styling: <code>[tecnikgeek_category_grid class=\"my-class\"]</code>."
+msgstr ""
+"在页面、文章或小工具中使用 <code>[tecnikgeek_category_grid]</code> "
+"简码。在区块编辑器中请使用<em>简码</em>区块；页面构建器也有简码元素。您还可以添加自己的类来设置样式：<code>[tecnikgeek_category_grid"
+" class=\"my-class\"]</code>。"
+
+msgid "Does it work without WooCommerce?"
+msgstr "没有 WooCommerce 也能用吗？"
+
+msgid ""
+"Yes. With WooCommerce the plugin offers the product categories; without it, "
+"it uses the post categories and tags."
+msgstr "可以。安装了 WooCommerce 时，插件提供产品分类；没有时，则使用文章分类和标签。"
+
+msgid "Content and images"
+msgstr "内容和图片"
+
+msgid "Where does the image of a block come from?"
+msgstr "分类块的图片从哪里来？"
+
+msgid ""
+"From the one you choose here, in the block row. If you leave it empty and "
+"the block is a WooCommerce product category, the grid uses the image of that"
+" category."
+msgstr "来自您在此处分类块所在行选择的图片。如果留空，且该分类块是 WooCommerce 产品分类，网格将使用该分类的图片。"
+
+msgid "What is the difference between a block and its links?"
+msgstr "分类块和它的链接有什么区别？"
+
+msgid ""
+"The <strong>block</strong> is the box with the image; the "
+"<strong>links</strong> are listed under it, usually the sub-categories. You "
+"can choose the links by hand or tick \"Use the sub-categories "
+"automatically\" and let the plugin pick up to six."
+msgstr ""
+"<strong>分类块</strong>是带图片的方框；<strong>链接</strong>列在它的下方，通常是子分类。您可以手动选择链接，也可以勾选“自动使用子分类”，让插件选取最多六个。"
+
+msgid "Does the title I write here change the category name?"
+msgstr "我在这里填写的标题会更改分类名称吗？"
+
+msgid ""
+"No: it is only the label shown in the grid. The real category stays as it "
+"is."
+msgstr "不会：它只是网格中显示的文字，真正的分类保持不变。"
+
+msgid "In which order do the blocks appear?"
+msgstr "分类块按什么顺序显示？"
+
+msgid ""
+"In the order they have on this page: drag them by the handle to reorder "
+"them, then save."
+msgstr "按照它们在本页面上的顺序：拖动手柄即可重新排序，然后保存。"
+
+msgid "Sizes and look"
+msgstr "尺寸和外观"
+
+msgid "What do the sizes at the top change?"
+msgstr "顶部的尺寸分别更改什么？"
+
+msgid ""
+"<em>Gap</em> is the space between the boxes, <em>image size</em> the size of"
+" the round image, <em>block width</em> and <em>block height</em> the box, "
+"<em>link font size</em> the size of the links. <em>Width on mobile</em> is "
+"the share of the screen each box takes on a phone: 45% means two per row, "
+"100% one per row."
+msgstr ""
+"<em>间距</em>是方框之间的空隙，<em>图片尺寸</em>是圆形图片的大小，<em>分类块宽度</em>和<em>分类块高度</em>是方框的大小，<em>链接字号</em>是链接文字的大小。<em>移动端宽度</em>是每个方框在手机上占屏幕的比例：45%"
+" 表示每行两个，100% 表示每行一个。"
+
+msgid "The images look stretched or uneven."
+msgstr "图片看起来被拉伸或大小不一。"
+
+msgid ""
+"The images are shown in a circle and cropped to fill it. Square images with "
+"the subject in the middle give the best result."
+msgstr "图片显示在圆形中，并经裁剪以填满圆形。主体居中的正方形图片效果最好。"
+
+msgid "Can I change the colours?"
+msgstr "可以更改颜色吗？"
+
+msgid ""
+"With a few lines of additional CSS, using the class you pass in the "
+"shortcode. First check whether your theme settings already give the same "
+"result."
+msgstr "可以，用几行额外 CSS，配合您在简码中传入的类即可。请先查看主题设置是否已能实现同样的效果。"
+
+msgid "It does not seem to work"
+msgstr "好像不起作用"
+
+msgid "The page shows the shortcode text instead of the grid."
+msgstr "页面显示的是简码文本，而不是网格。"
+
+msgid ""
+"The plugin is not active, or the shortcode is inside a block that does not "
+"run shortcodes (for example a Custom HTML block). Put it in a "
+"<em>Shortcode</em> block."
+msgstr "插件未启用，或者简码位于不运行简码的区块中（例如“自定义 HTML”区块）。请将它放到<em>简码</em>区块中。"
+
+msgid "The page shows nothing at all."
+msgstr "页面上什么都没有显示。"
+
+msgid ""
+"The grid has no blocks yet, or the chosen categories have been deleted. Add "
+"at least one block on the Grid page and save."
+msgstr "网格中还没有分类块，或者所选分类已被删除。请在“网格”页面至少添加一个分类块并保存。"
+
+msgid "I changed the grid but the site still shows the old one."
+msgstr "我修改了网格，但站点仍显示旧的网格。"
+
+msgid ""
+"It is the cache. Clear the cache of your site or hosting and reload the page"
+" with <code>Ctrl+F5</code>."
+msgstr "这是缓存造成的。请清除站点或主机的缓存，然后按 <code>Ctrl+F5</code> 重新加载页面。"
+
+msgid "Frequently asked questions"
+msgstr "常见问题"
+
+msgid ""
+"How the plugin works and answers to the most common questions. Click a "
+"question to open it."
+msgstr "插件的工作原理以及最常见问题的解答。点击问题即可展开。"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "WooCommerce: product categories"
+msgstr "WooCommerce：产品分类"
+
+msgid "Posts: categories"
+msgstr "文章：分类"
+
+msgid "Posts: tags"
+msgstr "文章：标签"
+
+msgid "Drag to reorder"
+msgstr "拖动以重新排序"
+
+msgid "New block"
+msgstr "新分类块"
+
+msgid "Taxonomy"
+msgstr "分类法"
+
+msgid "Category"
+msgstr "分类"
+
+msgid "Type to search…"
+msgstr "输入以搜索…"
+
+msgid "None selected"
+msgstr "未选择"
+
+msgid "Title (optional)"
+msgstr "标题（可选）"
+
+msgid "If empty, the category name is used"
+msgstr "如果留空，则使用分类名称"
+
+msgid "Image"
+msgstr "图片"
+
+msgid "https://… (optional)"
+msgstr "https://… （可选）"
+
+msgid "Choose from Media"
+msgstr "从媒体库选择"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Links under the block"
+msgstr "分类块下方的链接"
+
+msgid "Use the sub-categories automatically (up to 6)"
+msgstr "自动使用子分类（最多 6 个）"
+
+msgid "Or choose the links by hand:"
+msgstr "或手动选择链接："
+
+msgid "Search a sub-category…"
+msgstr "搜索子分类…"
+
+msgid "Gap (px)"
+msgstr "间距（px）"
+
+msgid "Image size (px)"
+msgstr "图片尺寸（px）"
+
+msgid "Block width (px)"
+msgstr "分类块宽度（px）"
+
+msgid "Block height (px)"
+msgstr "分类块高度（px）"
+
+msgid "Link font size (px)"
+msgstr "链接字号（px）"
+
+msgid "Width on mobile (%)"
+msgstr "移动端宽度（%）"
+
+msgid "Shortcode"
+msgstr "简码"
+
+msgid ""
+"Add the blocks (categories) and their links (sub-categories), then place the"
+" grid wherever you want with:"
+msgstr "添加分类块（分类）及其链接（子分类），然后用以下简码将网格放到您想要的位置："
+
+msgid "(optional: %s)"
+msgstr "（可选：%s）"
+
+msgid "Look"
+msgstr "外观"
+
+msgid "Category blocks"
+msgstr "分类块"
+
+msgid "Add block"
+msgstr "添加分类块"
+
+msgid ""
+"With WooCommerce, choose the product categories. If a block has no image, "
+"the grid uses the image of the WooCommerce category."
+msgstr "使用 WooCommerce 时，请选择产品分类。如果分类块没有图片，网格将使用该 WooCommerce 分类的图片。"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Grid of categories with image and title"
+msgstr "带图片和标题的分类网格"
+
+msgid "Sub-category links under each block"
+msgstr "每个分类块下方显示子分类链接"
+
+msgid "Links chosen by hand or automatically"
+msgstr "链接可手动选择或自动生成"
+
+msgid "WooCommerce product categories, post categories and tags"
+msgstr "支持 WooCommerce 产品分类、文章分类和标签"
+
+msgid "Image from the Media Library or the WooCommerce category"
+msgstr "图片来自媒体库或 WooCommerce 分类"
+
+msgid "Blocks reordered by drag and drop"
+msgstr "通过拖放对分类块重新排序"
+
+msgid "Sizes and spacing you can set"
+msgstr "可设置尺寸和间距"
+
+msgid "Width on mobile you can set"
+msgstr "可设置移动端宽度"
+
+msgid "One shortcode, usable anywhere"
+msgstr "一个简码，随处可用"
+
+msgid "Style loaded only where the grid is shown"
+msgstr "仅在显示网格的地方加载样式"
+
+msgid "What is Category Grid?"
+msgstr "什么是 Category Grid？"
+
+msgid ""
+"<strong>Category Grid</strong> builds a grid of categories, each with a "
+"round image, a title and the links to its sub-categories. You set it up once"
+" on the Grid page and show it anywhere with the "
+"<code>[tecnikgeek_category_grid]</code> shortcode."
+msgstr ""
+"<strong>Category Grid</strong> "
+"可以创建分类网格，每个分类都带有圆形图片、标题和指向其子分类的链接。您只需在“网格”页面设置一次，即可用 "
+"<code>[tecnikgeek_category_grid]</code> 简码在任意位置显示。"
+
+msgid ""
+"The plugin is completely <strong>free</strong>: every feature is included."
+msgstr "本插件完全<strong>免费</strong>：包含所有功能。"
+
+msgid "How to start"
+msgstr "如何开始"
+
+msgid "Open the Grid page and click \"Add block\"."
+msgstr "打开“网格”页面，点击“添加分类块”。"
+
+msgid ""
+"Choose the taxonomy, search the category and, if you like, pick an image and"
+" a title."
+msgstr "选择分类法，搜索分类，还可以根据需要选择图片和标题。"
+
+msgid ""
+"Choose the links under the block, or tick the box to use the sub-categories "
+"automatically."
+msgstr "选择分类块下方的链接，或勾选复选框以自动使用子分类。"
+
+msgid ""
+"Save, then put [tecnikgeek_category_grid] where you want the grid to appear."
+msgstr "保存，然后将 [tecnikgeek_category_grid] 放到您希望显示网格的位置。"
+
+msgid "Features"
+msgstr "功能"
+
+msgid "Do you like this plugin?"
+msgstr "您喜欢这个插件吗？"
+
+msgid ""
+"If Category Grid is useful to you, a small donation helps keep it free and "
+"up to date."
+msgstr "如果 Category Grid 对您有用，一笔小额捐赠将有助于它保持免费并持续更新。"
+
+msgid "Make a donation"
+msgstr "捐赠"
+
+msgid "Created by"
+msgstr "作者"
+
+msgid "Webmaster & UX/UI Designer"
+msgstr "网站管理员兼 UX/UI 设计师"
+
+msgid "Need help?"
+msgstr "需要帮助吗？"
+
+msgid "Contact me"
+msgstr "联系我"
+
+msgid "Information"
+msgstr "信息"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Plan"
+msgstr "方案"
+
+msgid "Buy me a coffee"
+msgstr "请我喝杯咖啡"
+
+msgid ""
+"Do you like this plugin? It is free and stays free: support its development "
+"with a small donation."
+msgstr "您喜欢这个插件吗？它是免费的，并将一直免费：欢迎用小额捐赠支持它的开发。"
+
+msgid "No results"
+msgstr "没有结果"
+
+msgid "Select an image"
+msgstr "选择图片"
+
+msgid "Use this image"
+msgstr "使用此图片"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "You are not allowed to do this."
+msgstr "您没有权限执行此操作。"
+
+msgid "Done: the other copy has been deactivated."
+msgstr "完成：另一个副本已停用。"
+
+msgid "%s is active twice"
+msgstr "%s 被启用了两次"
+
+msgid ""
+"This site is also using the copy downloaded from the TecnikGeek site (%s). "
+"Only one is needed."
+msgstr "本站点还启用了从 TecnikGeek 网站下载的副本（%s）。只需保留一个。"
+
+msgid ""
+"Each copy has its own settings: check the ones of this copy before you "
+"deactivate the other."
+msgstr "每个副本都有各自的设置：停用另一个之前，请先检查此副本的设置。"
+
+msgid "Deactivate the other copy"
+msgstr "停用另一个副本"
+
+msgid ""
+"Builds a grid of categories with image, title and sub-category links, set up"
+" once in the admin and placed anywhere with the [tecnikgeek_category_grid] "
+"shortcode."
+msgstr "创建带图片、标题和子分类链接的分类网格，在后台设置一次，即可用 [tecnikgeek_category_grid] 简码放置在任意位置。"

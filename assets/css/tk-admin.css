@@ -1,0 +1,198 @@
+/* ── tecnikgeek-category admin.css — Standard TK v1.0 (donazione) ── */
+
+.tecnikgeek-category-wrap {
+    --tk-navy: #0f172a;
+    --tk-navy-2: #1e293b;
+    --tk-navy-3: #334155;
+    --tk-accent: #3b82f6;
+    --tk-accent-d: #2563eb;
+    --tk-accent-l: #dbeafe;
+    --tk-accent-ll: #eff6ff;
+    --tk-green: #10b981; --tk-green-l: #d1fae5; --tk-green-d: #065f46;
+    --tk-amber: #f59e0b; --tk-amber-l: #fef3c7; --tk-amber-d: #92400e;
+    --tk-red: #ef4444;   --tk-red-l: #fee2e2;   --tk-red-d: #991b1b;
+    --tk-blue: #3b82f6;  --tk-blue-l: #dbeafe;
+    --tk-indigo: #6366f1; --tk-indigo-l: #e0e7ff;
+    --tk-gray-50: #f8fafc;  --tk-gray-100: #f1f5f9;
+    --tk-gray-200: #e2e8f0; --tk-gray-300: #cbd5e1;
+    --tk-gray-500: #64748b; --tk-gray-700: #334155;
+    --tk-gray-900: #0f172a; --tk-white: #ffffff;
+    --tk-radius: 10px;
+    --tk-radius-sm: 6px;
+    --tk-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+    --tk-shadow-md: 0 4px 16px rgba(0,0,0,.08), 0 2px 6px rgba(0,0,0,.04);
+    --tk-shadow-lg: 0 10px 40px rgba(0,0,0,.12);
+    --tk-transition: all .18s cubic-bezier(.4,0,.2,1);
+    max-width: 100%;
+    margin: 20px 0 0 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+}
+
+@media (min-width: 783px) {
+    #wpcontent { padding: 0 20px !important; }
+}
+
+/* Header Bar */
+.tecnikgeek-category-header-bar {
+    background: linear-gradient(135deg, var(--tk-navy) 0%, var(--tk-navy-2) 60%, var(--tk-navy-3) 100%);
+    border-radius: var(--tk-radius) var(--tk-radius) 0 0;
+    padding: 22px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+}
+.tecnikgeek-category-header-left { display: flex; align-items: center; gap: 14px; }
+.tecnikgeek-category-header-icon {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, var(--tk-accent), var(--tk-accent-d));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff;
+    font-size: 22px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    align-self: center;
+}
+.tecnikgeek-category-header-bar h1 { color: var(--tk-white); font-size: 20px; font-weight: 700; margin: 0; padding: 0; line-height: 1.3; }
+.tk-version { color: rgba(255,255,255,.4); font-size: 12px; margin-left: 8px; }
+.tk-subtitle { color: rgba(255,255,255,.5); font-size: 11px; }
+
+/* Pill */
+.tk-plan-pill { padding: 5px 16px; border-radius: 50px; font-size: 12px; font-weight: 800; letter-spacing: .5px; color: #fff; flex-shrink: 0; }
+.tk-pill-free { background: #16a34a; }
+
+/* Toolbar */
+.tecnikgeek-category-toolbar {
+    background: var(--tk-white);
+    border: 1px solid var(--tk-gray-200);
+    border-top: none;
+    border-radius: 0;
+    padding: 0 20px;
+    display: flex; gap: 2px;
+    overflow-x: auto; flex-wrap: nowrap;
+    scrollbar-width: none;
+    box-shadow: var(--tk-shadow);
+}
+.tecnikgeek-category-toolbar::-webkit-scrollbar { display: none; }
+.tecnikgeek-category-tab {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 13px 14px; font-size: 13px; font-weight: 500; color: var(--tk-gray-500);
+    text-decoration: none; border: none; background: none;
+    border-bottom: 2px solid transparent; white-space: nowrap;
+    transition: color .15s, border-color .15s;
+}
+.tecnikgeek-category-tab:hover { color: var(--tk-navy); }
+.tecnikgeek-category-tab--active { color: var(--tk-navy); font-weight: 700; border-bottom-color: var(--tk-accent); }
+
+/* Layout 2 colonne */
+.tecnikgeek-category-layout {
+    display: grid; grid-template-columns: 1fr 280px; gap: 24px; align-items: start;
+    background: var(--tk-white); border: 1px solid var(--tk-gray-200); border-top: none;
+    border-radius: 0 0 var(--tk-radius) var(--tk-radius); padding: 28px;
+}
+.tecnikgeek-category-main { min-width: 0; }
+.tecnikgeek-category-sidebar-col { display: flex; flex-direction: column; gap: 20px; }
+
+/* Card */
+.tk-card { background: #fff; border: 1px solid var(--tk-gray-200); border-radius: var(--tk-radius); padding: 24px 28px; margin-bottom: 20px; box-shadow: var(--tk-shadow); }
+.tk-card h2 { font-size: 16px; font-weight: 700; color: var(--tk-navy); margin: 0 0 16px; padding-bottom: 12px; border-bottom: 1px solid var(--tk-gray-100); }
+.tk-card-accent { border-left: 4px solid var(--tk-accent); }
+
+/* Creator card */
+.tk-creator-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--tk-gray-500); margin-bottom: 14px; font-weight: 700; }
+.tk-creator-logo { border-radius: 20px; display: block; margin: 0 auto 14px; }
+.tk-creator-name { font-size: 14px; font-weight: 700; color: var(--tk-navy); }
+.tk-creator-role { font-size: 11px; color: var(--tk-gray-500); margin-bottom: 14px; }
+.tk-creator-help { font-size: 12px; color: var(--tk-gray-700); margin-bottom: 12px; }
+.tk-btn-contact { display: inline-block; padding: 8px 18px; background: var(--tk-navy); color: #fff !important; text-decoration: none; border-radius: 6px; font-weight: 700; font-size: 12px; transition: var(--tk-transition); }
+.tk-btn-contact:hover { background: var(--tk-navy-2); }
+
+/* Info card */
+.tk-info-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--tk-gray-500); margin-bottom: 14px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+.tk-info-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--tk-gray-100); font-size: 12px; }
+.tk-info-row:last-child { border-bottom: 0; }
+.tk-info-label { color: var(--tk-gray-500); font-weight: 500; }
+.tk-info-value { color: var(--tk-navy); font-weight: 700; }
+
+/* Badge */
+.tk-badge { display: inline-flex; padding: 3px 10px; border-radius: 50px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.tk-badge-green  { background: var(--tk-green-l);  color: var(--tk-green-d); }
+.tk-badge-amber  { background: var(--tk-amber-l);  color: var(--tk-amber-d); }
+.tk-badge-blue   { background: var(--tk-blue-l);   color: #1e40af; }
+
+
+/* Bottoni */
+.tk-btn-navy { display: inline-block; background: var(--tk-navy); color: #fff !important; text-decoration: none; border-radius: 6px; font-weight: 700; padding: 8px 18px; border: 0; cursor: pointer; font-size: 13px; transition: var(--tk-transition); }
+.tk-btn-navy:hover { background: var(--tk-navy-2); }
+
+/* Responsive */
+@media (max-width: 782px) {
+    .tecnikgeek-category-wrap { margin: 0; padding-top: 0; border-radius: 0; }
+    .tecnikgeek-category-header-bar { border-radius: 0; padding: 18px 20px; flex-wrap: nowrap; }
+    .tecnikgeek-category-header-left { flex: 1 1 auto; min-width: 0; }
+    /* La pastiglia resta a destra anche sul telefono */
+    .tk-plan-pill { margin-top: 0; align-self: center; flex: 0 0 auto; }
+    .tecnikgeek-category-toolbar { border-radius: 0; padding: 0 8px; }
+    .tecnikgeek-category-layout { grid-template-columns: 1fr; padding: 20px; border-radius: 0; }
+    .tecnikgeek-category-sidebar-col { order: 99; }
+    .tk-card { padding: 18px 20px; }
+}
+
+
+/* ── Scheda FAQ (standard TK) ──────────────────────────────────────────────
+   Il foglio condiviso di tk-menu rifinisce le stesse classi; queste servono
+   quando tk-menu non e' installato. */
+.tk-card-testa {
+    display: flex; align-items: center; gap: 12px;
+    margin: -4px 0 16px; padding: 0 0 14px;
+    border-bottom: 1px solid var(--tk-gray-100, #f1f5f9);
+}
+.tk-card-testa h2 { margin: 0; padding: 0; border: 0; font-size: 17px; font-weight: 700; color: var(--tk-navy, #0f172a); }
+.tk-card-icona {
+    width: 38px; height: 38px; flex: 0 0 38px;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 11px; background: var(--tk-gray-100, #f1f5f9);
+}
+.tk-card-icona .dashicons { font-size: 19px; width: 19px; height: 19px; color: var(--tk-accent-d, var(--tk-navy, #0f172a)); }
+.tk-faq { border-top: 1px solid var(--tk-gray-100, #f1f5f9); }
+.tk-faq:first-of-type { border-top: 0; }
+.tk-faq summary {
+    cursor: pointer; padding: 15px 30px 15px 0; font-weight: 600; font-size: 14px;
+    color: var(--tk-navy, #0f172a); list-style: none; position: relative;
+}
+.tk-faq summary::-webkit-details-marker { display: none; }
+.tk-faq summary::after {
+    content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+    font-size: 20px; color: var(--tk-accent-d, #0f172a); line-height: 1;
+}
+.tk-faq[open] summary::after { content: "\2212"; }
+.tk-faq summary:hover { color: var(--tk-accent-d, #0f172a); }
+.tk-faq-risposta { padding: 0 30px 16px 0; color: var(--tk-gray-700, #334155); font-size: 13.5px; line-height: 1.75; }
+.tk-faq-risposta p { margin: 0 0 10px; }
+.tk-faq-risposta code { font-size: 12px; }
+
+/* Donation card */
+.tecnikgeek-category-coffee-card { position: relative; overflow: hidden; text-align: center; padding: 26px 22px 24px !important; color: #fde9c8;
+	background: radial-gradient(120% 80% at 50% 0%, rgba(251,191,36,.30) 0%, rgba(251,191,36,0) 60%), linear-gradient(160deg, #3a2216 0%, #24150d 55%, #1a0f09 100%) !important;
+	border: 1px solid rgba(251,191,36,.35) !important; box-shadow: 0 14px 34px rgba(36,21,13,.30), inset 0 1px 0 rgba(255,255,255,.06) !important; }
+.tecnikgeek-category-coffee-card::before { content: ''; position: absolute; inset: -40%; pointer-events: none; opacity: .55;
+	background-image: radial-gradient(5px 8px at 50% 50%, rgba(251,191,36,.16) 60%, transparent 66%); background-size: 34px 34px; transform: rotate(-22deg); }
+.tecnikgeek-category-coffee-card > * { position: relative; }
+.tecnikgeek-category-coffee-cup { width: 64px; height: 64px; margin: 12px auto 14px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+	background: linear-gradient(145deg, #fcd34d, #d97706); box-shadow: 0 0 0 6px rgba(251,191,36,.14), 0 10px 24px rgba(217,119,6,.45); }
+.tecnikgeek-category-coffee-cup .dashicons { font-size: 30px; width: 30px; height: 30px; color: #3a2216; }
+.tecnikgeek-category-coffee-cup i { position: absolute; top: -18px; width: 4px; height: 16px; border-radius: 4px; opacity: 0;
+	background: linear-gradient(to top, rgba(253,233,200,.6), rgba(253,233,200,0)); animation: tecnikgeek-category-steam 2.6s ease-in-out infinite; }
+.tecnikgeek-category-coffee-cup i:nth-child(1) { left: 22px; }
+.tecnikgeek-category-coffee-cup i:nth-child(2) { left: 30px; top: -22px; height: 20px; animation-delay: .6s; }
+.tecnikgeek-category-coffee-cup i:nth-child(3) { left: 38px; animation-delay: 1.2s; }
+@keyframes tecnikgeek-category-steam { 0% { transform: translateY(8px) scaleY(.6); opacity: 0; } 40% { opacity: 1; } 100% { transform: translateY(-10px) scaleY(1.1); opacity: 0; } }
+.tk-card.tecnikgeek-category-coffee-card h2 { display: block; text-align: center; border: 0 !important; padding: 0 !important; margin: 0 0 8px !important; color: #fff !important; font-size: 17px !important; }
+.tecnikgeek-category-coffee-text { font-size: 13px; line-height: 1.6; color: rgba(253,233,200,.86) !important; margin: 0 0 18px !important; }
+.tecnikgeek-category-coffee-btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 7px; padding: 11px 22px; border-radius: 999px;
+	background: linear-gradient(135deg, #fcd34d, #f59e0b 45%, #d97706); color: #2a180e !important; font-weight: 800; font-size: 13px; text-decoration: none !important;
+	box-shadow: 0 8px 20px rgba(245,158,11,.35); transition: transform .2s ease, box-shadow .2s ease; }
+.tecnikgeek-category-coffee-btn .dashicons { font-size: 17px; width: 17px; height: 17px; color: #b91c1c; }
+.tecnikgeek-category-coffee-btn::after { content: ''; position: absolute; top: 0; left: -60%; width: 40%; height: 100%; transform: skewX(-20deg); transition: left .6s ease;
+	background: linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent); }
+.tecnikgeek-category-coffee-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(245,158,11,.5); }
+.tecnikgeek-category-coffee-btn:hover::after { left: 120%; }
+.tecnikgeek-category-coffee-btn:focus-visible { outline: 2px solid #fde68a; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .tecnikgeek-category-coffee-cup i { animation: none; opacity: .5; } .tecnikgeek-category-coffee-btn, .tecnikgeek-category-coffee-btn::after { transition: none; } }

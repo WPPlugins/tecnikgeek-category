@@ -1,0 +1,475 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tecnikgeek-category 1.3.3\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: tecnikgeek-category\n"
+
+msgid "Grid"
+msgstr "Сетка"
+
+msgid "FAQ"
+msgstr "Частые вопросы"
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "Category grid to place anywhere with a shortcode"
+msgstr "Сетка рубрик, которую можно вставить в любое место с помощью шорткода"
+
+msgid "How it works"
+msgstr "Как это работает"
+
+msgid "What is this plugin for?"
+msgstr "Для чего нужен этот плагин?"
+
+msgid ""
+"It builds a <strong>grid of categories</strong>, each with an image, a title"
+" and some links under it, to place anywhere on the site. You set it up once "
+"here and show it with a shortcode: if you change an image tomorrow, it "
+"changes everywhere you used the grid."
+msgstr ""
+"Он создаёт <strong>сетку рубрик</strong>: у каждой есть изображение, "
+"заголовок и несколько ссылок под ним. Сетку можно разместить в любом месте "
+"сайта. Вы настраиваете её здесь один раз и выводите шорткодом: если завтра "
+"вы замените изображение, оно изменится везде, где используется сетка."
+
+msgid "How do I put it in a page?"
+msgstr "Как вставить её на страницу?"
+
+msgid ""
+"With the <code>[tecnikgeek_category_grid]</code> shortcode, in a page, a "
+"post or a widget. In the block editor use the <em>Shortcode</em> block; page"
+" builders have a shortcode element too. You can add your own class for "
+"styling: <code>[tecnikgeek_category_grid class=\"my-class\"]</code>."
+msgstr ""
+"С помощью шорткода <code>[tecnikgeek_category_grid]</code> на странице, в "
+"записи или в виджете. В редакторе блоков используйте блок <em>Шорткод</em>; "
+"в конструкторах страниц тоже есть элемент для шорткодов. Для оформления "
+"можно добавить собственный класс: <code>[tecnikgeek_category_grid "
+"class=\"my-class\"]</code>."
+
+msgid "Does it work without WooCommerce?"
+msgstr "Работает ли он без WooCommerce?"
+
+msgid ""
+"Yes. With WooCommerce the plugin offers the product categories; without it, "
+"it uses the post categories and tags."
+msgstr ""
+"Да. С WooCommerce плагин предлагает категории товаров, а без него использует"
+" рубрики и метки записей."
+
+msgid "Content and images"
+msgstr "Содержимое и изображения"
+
+msgid "Where does the image of a block come from?"
+msgstr "Откуда берётся изображение блока?"
+
+msgid ""
+"From the one you choose here, in the block row. If you leave it empty and "
+"the block is a WooCommerce product category, the grid uses the image of that"
+" category."
+msgstr ""
+"Это изображение, которое вы выбираете здесь, в строке блока. Если оставить "
+"поле пустым, а блок — это категория товаров WooCommerce, сетка использует "
+"изображение этой категории."
+
+msgid "What is the difference between a block and its links?"
+msgstr "Чем блок отличается от своих ссылок?"
+
+msgid ""
+"The <strong>block</strong> is the box with the image; the "
+"<strong>links</strong> are listed under it, usually the sub-categories. You "
+"can choose the links by hand or tick \"Use the sub-categories "
+"automatically\" and let the plugin pick up to six."
+msgstr ""
+"<strong>Блок</strong> — это ячейка с изображением, а <strong>ссылки</strong>"
+" перечислены под ней, обычно это подрубрики. Можно выбрать ссылки вручную "
+"или отметить «Использовать подрубрики автоматически», и плагин сам подберёт "
+"до шести ссылок."
+
+msgid "Does the title I write here change the category name?"
+msgstr "Изменит ли заголовок, который я здесь пишу, название рубрики?"
+
+msgid ""
+"No: it is only the label shown in the grid. The real category stays as it "
+"is."
+msgstr "Нет, это только надпись в сетке. Сама рубрика остаётся без изменений."
+
+msgid "In which order do the blocks appear?"
+msgstr "В каком порядке выводятся блоки?"
+
+msgid ""
+"In the order they have on this page: drag them by the handle to reorder "
+"them, then save."
+msgstr ""
+"В том же порядке, что и на этой странице: перетащите их за маркер, чтобы "
+"изменить порядок, и сохраните."
+
+msgid "Sizes and look"
+msgstr "Размеры и внешний вид"
+
+msgid "What do the sizes at the top change?"
+msgstr "Что меняют размеры вверху страницы?"
+
+msgid ""
+"<em>Gap</em> is the space between the boxes, <em>image size</em> the size of"
+" the round image, <em>block width</em> and <em>block height</em> the box, "
+"<em>link font size</em> the size of the links. <em>Width on mobile</em> is "
+"the share of the screen each box takes on a phone: 45% means two per row, "
+"100% one per row."
+msgstr ""
+"<em>Отступ</em> — это расстояние между ячейками, <em>размер изображения</em>"
+" — размер круглого изображения, <em>ширина блока</em> и <em>высота "
+"блока</em> — размеры ячейки, <em>размер шрифта ссылок</em> — размер текста "
+"ссылок. <em>Ширина на мобильных</em> — это доля экрана, которую занимает "
+"каждая ячейка на телефоне: 45% — две в ряд, 100% — одна в ряд."
+
+msgid "The images look stretched or uneven."
+msgstr "Изображения выглядят растянутыми или разными по размеру."
+
+msgid ""
+"The images are shown in a circle and cropped to fill it. Square images with "
+"the subject in the middle give the best result."
+msgstr ""
+"Изображения выводятся в круге и обрезаются, чтобы заполнить его. Лучше всего"
+" подходят квадратные изображения, где главный объект находится в центре."
+
+msgid "Can I change the colours?"
+msgstr "Можно ли изменить цвета?"
+
+msgid ""
+"With a few lines of additional CSS, using the class you pass in the "
+"shortcode. First check whether your theme settings already give the same "
+"result."
+msgstr ""
+"Да, с помощью нескольких строк дополнительного CSS и класса, который вы "
+"указываете в шорткоде. Сначала проверьте, нельзя ли получить тот же "
+"результат в настройках темы."
+
+msgid "It does not seem to work"
+msgstr "Похоже, он не работает"
+
+msgid "The page shows the shortcode text instead of the grid."
+msgstr "На странице вместо сетки виден текст шорткода."
+
+msgid ""
+"The plugin is not active, or the shortcode is inside a block that does not "
+"run shortcodes (for example a Custom HTML block). Put it in a "
+"<em>Shortcode</em> block."
+msgstr ""
+"Плагин не активен, или шорткод находится в блоке, который не выполняет "
+"шорткоды (например, в блоке «Произвольный HTML»). Поместите его в блок "
+"<em>Шорткод</em>."
+
+msgid "The page shows nothing at all."
+msgstr "На странице совсем ничего не выводится."
+
+msgid ""
+"The grid has no blocks yet, or the chosen categories have been deleted. Add "
+"at least one block on the Grid page and save."
+msgstr ""
+"В сетке ещё нет блоков, или выбранные рубрики были удалены. Добавьте хотя бы"
+" один блок на странице «Сетка» и сохраните."
+
+msgid "I changed the grid but the site still shows the old one."
+msgstr "Сетка изменена, но на сайте всё ещё видна старая."
+
+msgid ""
+"It is the cache. Clear the cache of your site or hosting and reload the page"
+" with <code>Ctrl+F5</code>."
+msgstr ""
+"Это кэш. Очистите кэш сайта или хостинга и перезагрузите страницу, нажав "
+"<code>Ctrl+F5</code>."
+
+msgid "Frequently asked questions"
+msgstr "Часто задаваемые вопросы"
+
+msgid ""
+"How the plugin works and answers to the most common questions. Click a "
+"question to open it."
+msgstr ""
+"Как работает плагин и ответы на самые частые вопросы. Нажмите на вопрос, "
+"чтобы открыть ответ."
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "WooCommerce: product categories"
+msgstr "WooCommerce: категории товаров"
+
+msgid "Posts: categories"
+msgstr "Записи: рубрики"
+
+msgid "Posts: tags"
+msgstr "Записи: метки"
+
+msgid "Drag to reorder"
+msgstr "Перетащите, чтобы изменить порядок"
+
+msgid "New block"
+msgstr "Новый блок"
+
+msgid "Taxonomy"
+msgstr "Таксономия"
+
+msgid "Category"
+msgstr "Рубрика"
+
+msgid "Type to search…"
+msgstr "Начните вводить для поиска…"
+
+msgid "None selected"
+msgstr "Ничего не выбрано"
+
+msgid "Title (optional)"
+msgstr "Заголовок (необязательно)"
+
+msgid "If empty, the category name is used"
+msgstr "Если оставить пустым, используется название рубрики"
+
+msgid "Image"
+msgstr "Изображение"
+
+msgid "https://… (optional)"
+msgstr "https://… (необязательно)"
+
+msgid "Choose from Media"
+msgstr "Выбрать из библиотеки"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Links under the block"
+msgstr "Ссылки под блоком"
+
+msgid "Use the sub-categories automatically (up to 6)"
+msgstr "Использовать подрубрики автоматически (до 6)"
+
+msgid "Or choose the links by hand:"
+msgstr "Или выберите ссылки вручную:"
+
+msgid "Search a sub-category…"
+msgstr "Найти подрубрику…"
+
+msgid "Gap (px)"
+msgstr "Отступ (px)"
+
+msgid "Image size (px)"
+msgstr "Размер изображения (px)"
+
+msgid "Block width (px)"
+msgstr "Ширина блока (px)"
+
+msgid "Block height (px)"
+msgstr "Высота блока (px)"
+
+msgid "Link font size (px)"
+msgstr "Размер шрифта ссылок (px)"
+
+msgid "Width on mobile (%)"
+msgstr "Ширина на мобильных (%)"
+
+msgid "Shortcode"
+msgstr "Шорткод"
+
+msgid ""
+"Add the blocks (categories) and their links (sub-categories), then place the"
+" grid wherever you want with:"
+msgstr ""
+"Добавьте блоки (рубрики) и их ссылки (подрубрики), затем разместите сетку "
+"где угодно с помощью шорткода:"
+
+msgid "(optional: %s)"
+msgstr "(необязательно: %s)"
+
+msgid "Look"
+msgstr "Внешний вид"
+
+msgid "Category blocks"
+msgstr "Блоки рубрик"
+
+msgid "Add block"
+msgstr "Добавить блок"
+
+msgid ""
+"With WooCommerce, choose the product categories. If a block has no image, "
+"the grid uses the image of the WooCommerce category."
+msgstr ""
+"С WooCommerce выбирайте категории товаров. Если у блока нет изображения, "
+"сетка использует изображение категории WooCommerce."
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Grid of categories with image and title"
+msgstr "Сетка рубрик с изображением и заголовком"
+
+msgid "Sub-category links under each block"
+msgstr "Ссылки на подрубрики под каждым блоком"
+
+msgid "Links chosen by hand or automatically"
+msgstr "Ссылки подбираются вручную или автоматически"
+
+msgid "WooCommerce product categories, post categories and tags"
+msgstr "Категории товаров WooCommerce, рубрики и метки записей"
+
+msgid "Image from the Media Library or the WooCommerce category"
+msgstr "Изображение из библиотеки файлов или из категории WooCommerce"
+
+msgid "Blocks reordered by drag and drop"
+msgstr "Порядок блоков меняется перетаскиванием"
+
+msgid "Sizes and spacing you can set"
+msgstr "Настраиваемые размеры и отступы"
+
+msgid "Width on mobile you can set"
+msgstr "Настраиваемая ширина на мобильных"
+
+msgid "One shortcode, usable anywhere"
+msgstr "Один шорткод, который работает где угодно"
+
+msgid "Style loaded only where the grid is shown"
+msgstr "Стили загружаются только там, где выводится сетка"
+
+msgid "What is Category Grid?"
+msgstr "Что такое Category Grid?"
+
+msgid ""
+"<strong>Category Grid</strong> builds a grid of categories, each with a "
+"round image, a title and the links to its sub-categories. You set it up once"
+" on the Grid page and show it anywhere with the "
+"<code>[tecnikgeek_category_grid]</code> shortcode."
+msgstr ""
+"<strong>Category Grid</strong> создаёт сетку рубрик: у каждой есть круглое "
+"изображение, заголовок и ссылки на подрубрики. Вы настраиваете её один раз "
+"на странице «Сетка» и выводите где угодно шорткодом "
+"<code>[tecnikgeek_category_grid]</code>."
+
+msgid ""
+"The plugin is completely <strong>free</strong>: every feature is included."
+msgstr "Плагин полностью <strong>бесплатный</strong>: все функции включены."
+
+msgid "How to start"
+msgstr "С чего начать"
+
+msgid "Open the Grid page and click \"Add block\"."
+msgstr "Откройте страницу «Сетка» и нажмите «Добавить блок»."
+
+msgid ""
+"Choose the taxonomy, search the category and, if you like, pick an image and"
+" a title."
+msgstr ""
+"Выберите таксономию, найдите рубрику и при желании укажите изображение и "
+"заголовок."
+
+msgid ""
+"Choose the links under the block, or tick the box to use the sub-categories "
+"automatically."
+msgstr ""
+"Выберите ссылки под блоком или отметьте флажок, чтобы использовать "
+"подрубрики автоматически."
+
+msgid ""
+"Save, then put [tecnikgeek_category_grid] where you want the grid to appear."
+msgstr ""
+"Сохраните и вставьте [tecnikgeek_category_grid] там, где должна появиться "
+"сетка."
+
+msgid "Features"
+msgstr "Возможности"
+
+msgid "Do you like this plugin?"
+msgstr "Вам нравится этот плагин?"
+
+msgid ""
+"If Category Grid is useful to you, a small donation helps keep it free and "
+"up to date."
+msgstr ""
+"Если Category Grid вам полезен, небольшое пожертвование поможет сохранить "
+"его бесплатным и актуальным."
+
+msgid "Make a donation"
+msgstr "Сделать пожертвование"
+
+msgid "Created by"
+msgstr "Автор"
+
+msgid "Webmaster & UX/UI Designer"
+msgstr "Вебмастер и UX/UI-дизайнер"
+
+msgid "Need help?"
+msgstr "Нужна помощь?"
+
+msgid "Contact me"
+msgstr "Связаться со мной"
+
+msgid "Information"
+msgstr "Информация"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "Plan"
+msgstr "План"
+
+msgid "Buy me a coffee"
+msgstr "Угостите меня кофе"
+
+msgid ""
+"Do you like this plugin? It is free and stays free: support its development "
+"with a small donation."
+msgstr ""
+"Вам нравится этот плагин? Он бесплатный и останется таким: поддержите его "
+"разработку небольшим пожертвованием."
+
+msgid "No results"
+msgstr "Ничего не найдено"
+
+msgid "Select an image"
+msgstr "Выберите изображение"
+
+msgid "Use this image"
+msgstr "Использовать это изображение"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "You are not allowed to do this."
+msgstr "У вас нет прав на это действие."
+
+msgid "Done: the other copy has been deactivated."
+msgstr "Готово: другая копия отключена."
+
+msgid "%s is active twice"
+msgstr "Плагин %s активен дважды"
+
+msgid ""
+"This site is also using the copy downloaded from the TecnikGeek site (%s). "
+"Only one is needed."
+msgstr ""
+"На этом сайте также активна копия, скачанная с сайта TecnikGeek (%s). "
+"Достаточно одной."
+
+msgid ""
+"Each copy has its own settings: check the ones of this copy before you "
+"deactivate the other."
+msgstr ""
+"У каждой копии свои настройки: проверьте настройки этой копии, прежде чем "
+"отключать другую."
+
+msgid "Deactivate the other copy"
+msgstr "Отключить другую копию"
+
+msgid ""
+"Builds a grid of categories with image, title and sub-category links, set up"
+" once in the admin and placed anywhere with the [tecnikgeek_category_grid] "
+"shortcode."
+msgstr ""
+"Создаёт сетку рубрик с изображением, заголовком и ссылками на подрубрики: "
+"настраивается один раз в консоли и выводится в любом месте шорткодом "
+"[tecnikgeek_category_grid]."

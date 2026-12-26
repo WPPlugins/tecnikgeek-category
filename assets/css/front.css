@@ -1,0 +1,172 @@
+.tkcg-container.tecnikgeek-category-grid{
+  color:#000;
+  display:flex;
+  justify-content:center;
+  gap:var(--tk-gap, 20px);
+  flex-wrap:wrap;
+  padding:20px;
+}
+
+.tkcg-block{
+  width:var(--tk-block-w, 150px);
+  height:var(--tk-block-h, 180px);
+  text-align:center;
+  padding:15px;
+  position:relative;
+  overflow:hidden;
+  box-sizing:border-box;
+}
+
+.tkcg-content{
+  position:relative;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+  transition:transform .3s ease;
+  cursor:pointer;
+}
+
+.tkcg-thumb{
+  width:var(--tk-thumb, 100px);
+  height:auto;
+  aspect-ratio:1/1;
+  border-radius:50% !important;
+  overflow:hidden !important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:transform .3s ease;
+  cursor:pointer;
+  text-decoration:none;
+}
+
+.tkcg-thumb img{
+  aspect-ratio:1/1;
+  border-radius:50% !important;
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+  display:block;
+}
+
+.tkcg-thumb:hover,
+.tkcg-thumb:hover img{
+  border-radius:50% !important;
+}
+
+.tecnikgeek-category-thumb-fallback{
+  width:100%;
+  aspect-ratio:1/1;
+  height:auto;
+  border-radius:50%;
+}
+
+.tkcg-title{
+  font-weight:bold;
+  font-size:14px;
+  border-bottom:2px solid transparent;
+  transition:transform .3s ease, border-bottom .3s ease, opacity .3s ease, visibility .3s ease;
+  cursor:pointer;
+  color:#000;
+  text-decoration:none;
+}
+
+/* Sub-category links. */
+.tkcg-menu{
+  position:absolute;
+  bottom:-5px;
+  left:0;
+  width:100%;
+  transform:translateY(100%);
+  opacity:0;
+  transition:transform .3s ease, opacity .3s ease;
+  font-size:var(--tk-font, 13px);
+  z-index:1;
+}
+
+/* Centred list, no flex. */
+.tkcg-menu ul{
+  list-style:none;
+  margin:0;
+  padding:0;
+  text-align:center;
+  display:block !important;
+}
+
+.tkcg-menu li{
+  margin:1px 0;
+  line-height:1.9;
+  list-style:none;
+  text-align:center;
+}
+
+.tkcg-menu li a{
+  color:#000;
+  text-decoration:none;
+  display:inline-block;
+  margin:0 auto;
+  text-align:center;
+}
+
+.tkcg-menu li a:hover{
+  text-decoration:underline;
+}
+
+/* Hover animations. */
+.tkcg-block:hover .tkcg-thumb img{
+  transform:scale(.45);
+}
+
+.tkcg-block:hover .tkcg-content{
+  transform:translateY(-35px);
+}
+
+.tkcg-block:hover .tkcg-menu{
+  transform:translateY(0);
+  opacity:1;
+}
+
+.tkcg-block:hover .tkcg-title{
+  opacity:0;
+  visibility:hidden;
+  border-bottom:none;
+}
+
+.tecnikgeek-category-empty{
+  opacity:.5;
+}
+
+/* Phones. */
+@media screen and (max-width:768px){
+  .tkcg-container.tecnikgeek-category-grid{
+    justify-content:center;
+  }
+  .tkcg-container.tecnikgeek-category-grid .tkcg-block{
+    width:var(--tk-mobile-w, 45%);
+    margin-bottom:20px;
+  }
+}
+
+.tkcg-menu ul{ padding-left:0 !important; margin-left:0 !important; }
+/* Keyboard: the links open as on mouse hover. */
+.tkcg-block:focus-within .tkcg-thumb img{ transform:scale(.45); }
+.tkcg-block:focus-within .tkcg-content{ transform:translateY(-35px); }
+.tkcg-block:focus-within .tkcg-menu{ transform:translateY(0); opacity:1; }
+.tkcg-block:focus-within .tkcg-title{ opacity:0; visibility:hidden; }
+
+/* Phones and tablets have no hover: the links are always shown under the title. */
+@media (hover:none){
+  .tkcg-container.tecnikgeek-category-grid .tkcg-block{ height:auto; overflow:visible; }
+  .tkcg-block .tkcg-menu,
+  .tkcg-block:hover .tkcg-menu,
+  .tkcg-block:focus-within .tkcg-menu{ position:static; transform:none; opacity:1; margin-top:6px; }
+  .tkcg-block:hover .tkcg-content,
+  .tkcg-block:focus-within .tkcg-content{ transform:none; }
+  .tkcg-block:hover .tkcg-thumb img,
+  .tkcg-block:focus-within .tkcg-thumb img{ transform:none; }
+  .tkcg-block:hover .tkcg-title,
+  .tkcg-block:focus-within .tkcg-title{ opacity:1; visibility:visible; }
+  .tkcg-menu li{ line-height:1.6; }
+}

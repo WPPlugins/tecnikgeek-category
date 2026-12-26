@@ -1,0 +1,483 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tecnikgeek-category 1.3.3\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: tecnikgeek-category\n"
+
+msgid "Grid"
+msgstr "Grille"
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+msgid "Category grid to place anywhere with a shortcode"
+msgstr "Grille de catégories à placer où vous voulez avec un code court"
+
+msgid "How it works"
+msgstr "Fonctionnement"
+
+msgid "What is this plugin for?"
+msgstr "À quoi sert cette extension ?"
+
+msgid ""
+"It builds a <strong>grid of categories</strong>, each with an image, a title"
+" and some links under it, to place anywhere on the site. You set it up once "
+"here and show it with a shortcode: if you change an image tomorrow, it "
+"changes everywhere you used the grid."
+msgstr ""
+"Elle crée une <strong>grille de catégories</strong>, chacune avec une image,"
+" un titre et quelques liens en dessous, à placer n’importe où sur le site. "
+"Vous la configurez une seule fois ici et vous l’affichez avec un code "
+"court : si vous changez une image demain, elle change partout où vous avez "
+"utilisé la grille."
+
+msgid "How do I put it in a page?"
+msgstr "Comment la mettre dans une page ?"
+
+msgid ""
+"With the <code>[tecnikgeek_category_grid]</code> shortcode, in a page, a "
+"post or a widget. In the block editor use the <em>Shortcode</em> block; page"
+" builders have a shortcode element too. You can add your own class for "
+"styling: <code>[tecnikgeek_category_grid class=\"my-class\"]</code>."
+msgstr ""
+"Avec le code court <code>[tecnikgeek_category_grid]</code>, dans une page, "
+"un article ou un widget. Dans l’éditeur de blocs, utilisez le bloc <em>Code "
+"court</em> ; les constructeurs de page ont eux aussi un élément pour les "
+"codes courts. Vous pouvez ajouter votre propre classe pour la mise en "
+"forme : <code>[tecnikgeek_category_grid class=\"my-class\"]</code>."
+
+msgid "Does it work without WooCommerce?"
+msgstr "Fonctionne-t-elle sans WooCommerce ?"
+
+msgid ""
+"Yes. With WooCommerce the plugin offers the product categories; without it, "
+"it uses the post categories and tags."
+msgstr ""
+"Oui. Avec WooCommerce, l’extension propose les catégories de produits ; sans"
+" WooCommerce, elle utilise les catégories et les étiquettes des articles."
+
+msgid "Content and images"
+msgstr "Contenu et images"
+
+msgid "Where does the image of a block come from?"
+msgstr "D’où vient l’image d’un bloc ?"
+
+msgid ""
+"From the one you choose here, in the block row. If you leave it empty and "
+"the block is a WooCommerce product category, the grid uses the image of that"
+" category."
+msgstr ""
+"De celle que vous choisissez ici, dans la ligne du bloc. Si vous la laissez "
+"vide et que le bloc est une catégorie de produits WooCommerce, la grille "
+"utilise l’image de cette catégorie."
+
+msgid "What is the difference between a block and its links?"
+msgstr "Quelle est la différence entre un bloc et ses liens ?"
+
+msgid ""
+"The <strong>block</strong> is the box with the image; the "
+"<strong>links</strong> are listed under it, usually the sub-categories. You "
+"can choose the links by hand or tick \"Use the sub-categories "
+"automatically\" and let the plugin pick up to six."
+msgstr ""
+"Le <strong>bloc</strong> est le cadre avec l’image ; les "
+"<strong>liens</strong> sont listés en dessous, en général les sous-"
+"catégories. Vous pouvez choisir les liens à la main ou cocher « Utiliser "
+"automatiquement les sous-catégories » et laisser l’extension en choisir "
+"jusqu’à six."
+
+msgid "Does the title I write here change the category name?"
+msgstr "Le titre que j’écris ici change-t-il le nom de la catégorie ?"
+
+msgid ""
+"No: it is only the label shown in the grid. The real category stays as it "
+"is."
+msgstr ""
+"Non : c’est seulement le libellé affiché dans la grille. La vraie catégorie "
+"reste telle quelle."
+
+msgid "In which order do the blocks appear?"
+msgstr "Dans quel ordre les blocs apparaissent-ils ?"
+
+msgid ""
+"In the order they have on this page: drag them by the handle to reorder "
+"them, then save."
+msgstr ""
+"Dans l’ordre où ils sont sur cette page : faites-les glisser par la poignée "
+"pour les réorganiser, puis enregistrez."
+
+msgid "Sizes and look"
+msgstr "Dimensions et apparence"
+
+msgid "What do the sizes at the top change?"
+msgstr "Que changent les dimensions en haut de la page ?"
+
+msgid ""
+"<em>Gap</em> is the space between the boxes, <em>image size</em> the size of"
+" the round image, <em>block width</em> and <em>block height</em> the box, "
+"<em>link font size</em> the size of the links. <em>Width on mobile</em> is "
+"the share of the screen each box takes on a phone: 45% means two per row, "
+"100% one per row."
+msgstr ""
+"<em>Espacement</em> est l’espace entre les cadres, <em>taille de "
+"l’image</em> la taille de l’image ronde, <em>largeur du bloc</em> et "
+"<em>hauteur du bloc</em> celles du cadre, <em>taille de police des "
+"liens</em> la taille des liens. <em>Largeur sur mobile</em> est la part de "
+"l’écran occupée par chaque cadre sur un téléphone : 45 % signifie deux par "
+"ligne, 100 % un par ligne."
+
+msgid "The images look stretched or uneven."
+msgstr "Les images semblent étirées ou irrégulières."
+
+msgid ""
+"The images are shown in a circle and cropped to fill it. Square images with "
+"the subject in the middle give the best result."
+msgstr ""
+"Les images sont affichées dans un cercle et recadrées pour le remplir. Des "
+"images carrées avec le sujet au centre donnent le meilleur résultat."
+
+msgid "Can I change the colours?"
+msgstr "Puis-je changer les couleurs ?"
+
+msgid ""
+"With a few lines of additional CSS, using the class you pass in the "
+"shortcode. First check whether your theme settings already give the same "
+"result."
+msgstr ""
+"Avec quelques lignes de CSS additionnel, en utilisant la classe que vous "
+"indiquez dans le code court. Vérifiez d’abord si les réglages de votre thème"
+" permettent déjà d’obtenir le même résultat."
+
+msgid "It does not seem to work"
+msgstr "Cela ne semble pas fonctionner"
+
+msgid "The page shows the shortcode text instead of the grid."
+msgstr "La page affiche le texte du code court au lieu de la grille."
+
+msgid ""
+"The plugin is not active, or the shortcode is inside a block that does not "
+"run shortcodes (for example a Custom HTML block). Put it in a "
+"<em>Shortcode</em> block."
+msgstr ""
+"L’extension n’est pas activée, ou le code court se trouve dans un bloc qui "
+"n’exécute pas les codes courts (par exemple un bloc HTML personnalisé). "
+"Placez-le dans un bloc <em>Code court</em>."
+
+msgid "The page shows nothing at all."
+msgstr "La page n’affiche rien du tout."
+
+msgid ""
+"The grid has no blocks yet, or the chosen categories have been deleted. Add "
+"at least one block on the Grid page and save."
+msgstr ""
+"La grille n’a pas encore de blocs, ou les catégories choisies ont été "
+"supprimées. Ajoutez au moins un bloc sur la page Grille et enregistrez."
+
+msgid "I changed the grid but the site still shows the old one."
+msgstr "J’ai modifié la grille mais le site affiche encore l’ancienne."
+
+msgid ""
+"It is the cache. Clear the cache of your site or hosting and reload the page"
+" with <code>Ctrl+F5</code>."
+msgstr ""
+"C’est le cache. Videz le cache de votre site ou de votre hébergement et "
+"rechargez la page avec <code>Ctrl+F5</code>."
+
+msgid "Frequently asked questions"
+msgstr "Questions fréquentes"
+
+msgid ""
+"How the plugin works and answers to the most common questions. Click a "
+"question to open it."
+msgstr ""
+"Le fonctionnement de l’extension et les réponses aux questions les plus "
+"courantes. Cliquez sur une question pour l’ouvrir."
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "WooCommerce: product categories"
+msgstr "WooCommerce : catégories de produits"
+
+msgid "Posts: categories"
+msgstr "Articles : catégories"
+
+msgid "Posts: tags"
+msgstr "Articles : étiquettes"
+
+msgid "Drag to reorder"
+msgstr "Glisser pour réorganiser"
+
+msgid "New block"
+msgstr "Nouveau bloc"
+
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Type to search…"
+msgstr "Saisir pour rechercher…"
+
+msgid "None selected"
+msgstr "Aucune sélection"
+
+msgid "Title (optional)"
+msgstr "Titre (facultatif)"
+
+msgid "If empty, the category name is used"
+msgstr "S’il est vide, le nom de la catégorie est utilisé"
+
+msgid "Image"
+msgstr "Image"
+
+msgid "https://… (optional)"
+msgstr "https://… (facultatif)"
+
+msgid "Choose from Media"
+msgstr "Choisir dans la médiathèque"
+
+msgid "Clear"
+msgstr "Effacer"
+
+msgid "Links under the block"
+msgstr "Liens sous le bloc"
+
+msgid "Use the sub-categories automatically (up to 6)"
+msgstr "Utiliser automatiquement les sous-catégories (jusqu’à 6)"
+
+msgid "Or choose the links by hand:"
+msgstr "Ou choisissez les liens à la main :"
+
+msgid "Search a sub-category…"
+msgstr "Rechercher une sous-catégorie…"
+
+msgid "Gap (px)"
+msgstr "Espacement (px)"
+
+msgid "Image size (px)"
+msgstr "Taille de l’image (px)"
+
+msgid "Block width (px)"
+msgstr "Largeur du bloc (px)"
+
+msgid "Block height (px)"
+msgstr "Hauteur du bloc (px)"
+
+msgid "Link font size (px)"
+msgstr "Taille de police des liens (px)"
+
+msgid "Width on mobile (%)"
+msgstr "Largeur sur mobile (%)"
+
+msgid "Shortcode"
+msgstr "Code court"
+
+msgid ""
+"Add the blocks (categories) and their links (sub-categories), then place the"
+" grid wherever you want with:"
+msgstr ""
+"Ajoutez les blocs (catégories) et leurs liens (sous-catégories), puis placez"
+" la grille où vous voulez avec :"
+
+msgid "(optional: %s)"
+msgstr "(facultatif : %s)"
+
+msgid "Look"
+msgstr "Apparence"
+
+msgid "Category blocks"
+msgstr "Blocs de catégories"
+
+msgid "Add block"
+msgstr "Ajouter un bloc"
+
+msgid ""
+"With WooCommerce, choose the product categories. If a block has no image, "
+"the grid uses the image of the WooCommerce category."
+msgstr ""
+"Avec WooCommerce, choisissez les catégories de produits. Si un bloc n’a pas "
+"d’image, la grille utilise l’image de la catégorie WooCommerce."
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Grid of categories with image and title"
+msgstr "Grille de catégories avec image et titre"
+
+msgid "Sub-category links under each block"
+msgstr "Liens des sous-catégories sous chaque bloc"
+
+msgid "Links chosen by hand or automatically"
+msgstr "Liens choisis à la main ou automatiquement"
+
+msgid "WooCommerce product categories, post categories and tags"
+msgstr ""
+"Catégories de produits WooCommerce, catégories et étiquettes des articles"
+
+msgid "Image from the Media Library or the WooCommerce category"
+msgstr "Image de la médiathèque ou de la catégorie WooCommerce"
+
+msgid "Blocks reordered by drag and drop"
+msgstr "Blocs réorganisés par glisser-déposer"
+
+msgid "Sizes and spacing you can set"
+msgstr "Dimensions et espacement réglables"
+
+msgid "Width on mobile you can set"
+msgstr "Largeur sur mobile réglable"
+
+msgid "One shortcode, usable anywhere"
+msgstr "Un seul code court, utilisable partout"
+
+msgid "Style loaded only where the grid is shown"
+msgstr "Style chargé uniquement là où la grille est affichée"
+
+msgid "What is Category Grid?"
+msgstr "Qu’est-ce que Category Grid ?"
+
+msgid ""
+"<strong>Category Grid</strong> builds a grid of categories, each with a "
+"round image, a title and the links to its sub-categories. You set it up once"
+" on the Grid page and show it anywhere with the "
+"<code>[tecnikgeek_category_grid]</code> shortcode."
+msgstr ""
+"<strong>Category Grid</strong> crée une grille de catégories, chacune avec "
+"une image ronde, un titre et les liens vers ses sous-catégories. Vous la "
+"configurez une seule fois sur la page Grille et vous l’affichez où vous "
+"voulez avec le code court <code>[tecnikgeek_category_grid]</code>."
+
+msgid ""
+"The plugin is completely <strong>free</strong>: every feature is included."
+msgstr ""
+"L’extension est entièrement <strong>gratuite</strong> : toutes les "
+"fonctionnalités sont incluses."
+
+msgid "How to start"
+msgstr "Pour commencer"
+
+msgid "Open the Grid page and click \"Add block\"."
+msgstr "Ouvrez la page Grille et cliquez sur « Ajouter un bloc »."
+
+msgid ""
+"Choose the taxonomy, search the category and, if you like, pick an image and"
+" a title."
+msgstr ""
+"Choisissez la taxonomie, recherchez la catégorie et, si vous le souhaitez, "
+"choisissez une image et un titre."
+
+msgid ""
+"Choose the links under the block, or tick the box to use the sub-categories "
+"automatically."
+msgstr ""
+"Choisissez les liens sous le bloc, ou cochez la case pour utiliser "
+"automatiquement les sous-catégories."
+
+msgid ""
+"Save, then put [tecnikgeek_category_grid] where you want the grid to appear."
+msgstr ""
+"Enregistrez, puis placez [tecnikgeek_category_grid] là où vous voulez "
+"afficher la grille."
+
+msgid "Features"
+msgstr "Fonctionnalités"
+
+msgid "Do you like this plugin?"
+msgstr "Cette extension vous plaît ?"
+
+msgid ""
+"If Category Grid is useful to you, a small donation helps keep it free and "
+"up to date."
+msgstr ""
+"Si Category Grid vous est utile, un petit don aide à la garder gratuite et à"
+" jour."
+
+msgid "Make a donation"
+msgstr "Faire un don"
+
+msgid "Created by"
+msgstr "Créé par"
+
+msgid "Webmaster & UX/UI Designer"
+msgstr "Webmaster et UX/UI designer"
+
+msgid "Need help?"
+msgstr "Besoin d’aide ?"
+
+msgid "Contact me"
+msgstr "Me contacter"
+
+msgid "Information"
+msgstr "Informations"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Plan"
+msgstr "Formule"
+
+msgid "Buy me a coffee"
+msgstr "Offrez-moi un café"
+
+msgid ""
+"Do you like this plugin? It is free and stays free: support its development "
+"with a small donation."
+msgstr ""
+"Cette extension vous plaît ? Elle est gratuite et le restera : soutenez son "
+"développement avec un petit don."
+
+msgid "No results"
+msgstr "Aucun résultat"
+
+msgid "Select an image"
+msgstr "Sélectionner une image"
+
+msgid "Use this image"
+msgstr "Utiliser cette image"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "You are not allowed to do this."
+msgstr "Vous n’avez pas l’autorisation de faire cela."
+
+msgid "Done: the other copy has been deactivated."
+msgstr "C’est fait : l’autre copie a été désactivée."
+
+msgid "%s is active twice"
+msgstr "%s est activé deux fois"
+
+msgid ""
+"This site is also using the copy downloaded from the TecnikGeek site (%s). "
+"Only one is needed."
+msgstr ""
+"Ce site utilise aussi la copie téléchargée depuis le site TecnikGeek (%s). "
+"Une seule suffit."
+
+msgid ""
+"Each copy has its own settings: check the ones of this copy before you "
+"deactivate the other."
+msgstr ""
+"Chaque copie a ses propres réglages : vérifiez ceux de cette copie avant de "
+"désactiver l’autre."
+
+msgid "Deactivate the other copy"
+msgstr "Désactiver l’autre copie"
+
+msgid ""
+"Builds a grid of categories with image, title and sub-category links, set up"
+" once in the admin and placed anywhere with the [tecnikgeek_category_grid] "
+"shortcode."
+msgstr ""
+"Crée une grille de catégories avec image, titre et liens vers les sous-"
+"catégories, configurée une seule fois dans l’administration et placée où "
+"vous voulez avec le code court [tecnikgeek_category_grid]."
